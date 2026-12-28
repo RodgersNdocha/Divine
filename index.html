@@ -3,355 +3,502 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Divine Budget Entertainment | Sound, DJ, Video &amp; Events in Kenya</title>
-  <meta name="description" content="Where entertainment meets professionalism. Professional sound, DJ, MC, video coverage, livestreaming, and photography for events across Kenya. Call 0725 027 263.">
+  <title>Divine Budget Entertainment | Sound, DJ, Cinema &amp; Event Production in Kenya</title>
+  <meta name="description" content="Luxury event production, concert sound, DJs, MCs, 4K livestreaming, and photography across Kenya. Call 0725 027 263.">
   <link rel="icon" href="assets/logo.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=3.4">
 </head>
 <body>
 
-<header class="header">
-  <div class="wrap header__inner">
-    <a href="index.html" class="header__logo"><img src="assets/logo.jpg" alt="Divine Budget Entertainment"></a>
-    <nav class="nav" id="nav">
+<!-- Fixed Glass Header -->
+<header class="site-header" id="siteHeader">
+  <div class="wrap site-header__inner">
+    <a href="index.html" class="brand" aria-label="Divine Budget Entertainment Home">
+      <img src="assets/logo-dark.png" alt="Divine Budget Entertainment" class="brand__logo">
+    </a>
+
+    <nav class="site-nav" id="siteNav" aria-label="Primary">
       <a href="index.html" class="active" aria-current="page">Home</a>
       <a href="services.html">Services</a>
-      <a href="work.html">Our Work</a>
+      <a href="work.html">Portfolio</a>
       <a href="about.html">About</a>
       <a href="clients.html">Clients</a>
       <a href="contact.html">Contact</a>
     </nav>
-    <a href="tel:+254725027263" class="header__call">0725 027 263</a>
-    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+
+    <div class="site-header__actions">
+      <a href="tel:+254725027263" class="header-phone">0725 027 263</a>
+      <a href="#proposal" class="btn btn--gold header-cta">Request a Quote →</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
   </div>
 </header>
 
 <main>
 
-  <!-- Hero -->
-  <section class="hero">
-    <div class="wrap hero__grid">
-      <div class="hero__text">
-        <p class="kicker">Events &amp; Entertainment · Kenya</p>
-        <h1>Your one-stop events &amp; <span class="hero__typewriter"><span id="typedText">entertainment solution.</span><span class="hero__cursor" aria-hidden="true">|</span></span></h1>
-        <p class="hero__lead">Where entertainment meets professionalism. Sound, DJs, MCs, cameras and crew for weddings, launches, school events and everything in between. One call, one team.</p>
-        <div class="hero__actions">
-          <a href="#contact" class="btn btn--red">Get a quote</a>
-          <a href="#work" class="btn btn--line">View our work</a>
-        </div>
+  <!-- ROTATING MULTI-MEDIA HERO: Alternating Live Videos & High-Res Photography -->
+  <section class="cinema-hero" id="top">
+    <div class="hero-slides" id="heroSlides">
+      <!-- Slide 1: Video -->
+      <div class="hero-slide is-active" data-kind="Video" data-caption="Martha &amp; Alfred — Stage Celebration" data-tagline="Sound, DJs, MCs, cinema &amp; photography — one team.">
+        <video autoplay muted loop playsinline poster="assets/media/posters/reel-celebration.jpg">
+          <source src="assets/media/reels/reel-celebration.mp4" type="video/mp4">
+        </video>
       </div>
-      <figure class="hero__photo">
-        <img src="assets/gallery/work-2.jpg" alt="Dancers performing at a Tower Sacco event covered by Divine Budget Entertainment">
-        <figcaption>Tower Sacco event, Thika</figcaption>
-      </figure>
+
+      <!-- Slide 2: Photo -->
+      <div class="hero-slide" data-kind="Photo" data-caption="Concert Stage &amp; DB Line-Array Rig" data-tagline="Crystal-clear touring audio for any crowd size.">
+        <img src="assets/media/photos/stage-concert-wide.jpg" alt="Divine Budget concert stage and DB line-array sound stacks">
+      </div>
+
+      <!-- Slide 3: Video -->
+      <div class="hero-slide" data-kind="Video" data-caption="After-Dark Pioneer DJ Console Set" data-tagline="Crowd-reading DJs &amp; charismatic MCs until late.">
+        <video muted loop playsinline preload="metadata" poster="assets/media/posters/reel-dj-night.jpg" style="object-position: center 45%;">
+          <source src="assets/media/reels/reel-dj-night.mp4" type="video/mp4">
+        </video>
+      </div>
+
+      <!-- Slide 4: Photo -->
+      <div class="hero-slide" data-kind="Photo" data-caption="Bridal Party Reception Joy" data-tagline="Unscripted emotion captured in luminous detail.">
+        <img src="assets/media/photos/wedding-stage-celebration.jpg" alt="Bridal party celebrating on stage">
+      </div>
+
+      <!-- Slide 5: Video -->
+      <div class="hero-slide" data-kind="Video" data-caption="Live Band &amp; Golden Stage Lighting" data-tagline="Warm stage washes and balanced Front-of-House mixes.">
+        <video muted loop playsinline preload="metadata" poster="assets/media/posters/reel-live-stage.jpg" style="object-position: center 40%;">
+          <source src="assets/media/reels/reel-live-stage.mp4" type="video/mp4">
+        </video>
+      </div>
+
+      <!-- Slide 6: Photo -->
+      <div class="hero-slide" data-kind="Photo" data-caption="Editorial Wedding Photography" data-tagline="Timeless portraits across all 47 counties in Kenya.">
+        <img src="assets/media/photos/wedding-groomsmen-editorial.jpg" alt="Groomsmen editorial lineup">
+      </div>
+
+      <!-- Slide 7: Video -->
+      <div class="hero-slide" data-kind="Video" data-caption="Emerald &amp; Ivory Garden Pavilion" data-tagline="Sleek PA setups tailored to luxury tented venues.">
+        <video muted loop playsinline preload="metadata" poster="assets/media/posters/reel-garden-setup.jpg" style="object-position: center 50%;">
+          <source src="assets/media/reels/reel-garden-setup.mp4" type="video/mp4">
+        </video>
+      </div>
+
+      <!-- Slide 8: Photo -->
+      <div class="hero-slide" data-kind="Photo" data-caption="Crimson Touring Stage &amp; Subwoofers" data-tagline="Owned flight-cased gear, rigged early by uniformed crew.">
+        <img src="assets/media/photos/stage-rig-crimson.jpg" alt="Crimson stage wash and DB touring speaker rig">
+      </div>
     </div>
 
-    <div class="wrap">
-      <ul class="occasions">
-        <li>Uthoni</li><li>Product launches</li><li>Weddings</li><li>DJ agency</li><li>Burials</li><li>Birthday parties</li><li>Public address</li><li>School events</li><li>Fundraising</li>
-      </ul>
+    <div class="cinema-hero__scrim"></div>
+
+    <div class="cinema-hero__content">
+      <p class="hero-eyebrow">Event Production · Kenya</p>
+      <h1 class="display-xl cinema-hero__title">The art of <em>unforgettable</em> celebrations.</h1>
+      <p class="serif-sub cinema-hero__tagline" id="heroTagline">Sound, DJs, MCs, cinema &amp; photography — one team.</p>
+      <div class="cinema-hero__actions">
+        <a href="#proposal" class="btn btn--gold">Request a Quote →</a>
+        <button type="button" class="btn btn--ghost" data-open-reel="celebration">Watch Showreel ▶</button>
+      </div>
+    </div>
+
+    <!-- Bottom Slide Switcher & Progress Bars -->
+    <div class="hero-deck">
+      <div class="hero-deck__controls">
+        <button type="button" class="hero-arrow" id="heroPrev" aria-label="Previous hero slide">←</button>
+        <div class="hero-bars" id="heroBars"></div>
+        <button type="button" class="hero-arrow" id="heroNext" aria-label="Next hero slide">→</button>
+      </div>
     </div>
   </section>
 
-  <!-- Key Numbers -->
-  <section class="numbers">
-    <div class="wrap numbers__grid">
-      <div class="numbers__item"><strong>5</strong><span>years in the business</span></div>
-      <div class="numbers__item"><strong>380+</strong><span>projects completed</span></div>
-      <p class="numbers__note">Our journey is not too long, but we are proud that our dedication and efforts have been recognised along the way.</p>
+  <!-- Minimal Editorial Statement -->
+  <section class="manifesto-sec">
+    <div class="wrap">
+      <div class="manifesto-quote reveal">
+        <span class="eyebrow">Our Philosophy</span>
+        <h2>We direct <em>experiences</em>, not just events.</h2>
+      </div>
     </div>
   </section>
 
-  <!-- Services (Full) -->
-  <section class="services" id="services">
+  <!-- Auto-Gliding Landscape Photo Filmstrip -->
+  <section class="filmstrip-sec" aria-label="Featured event photography strip">
+    <div class="filmstrip-track" id="filmstripTrack"></div>
+  </section>
+
+  <!-- Image-First 6 Services Visual Grid (Minimal Text, Big Bright Photos) -->
+  <section class="disciplines-sec" id="services">
     <div class="wrap">
-      <div class="section-head">
+      <div class="sec-head reveal">
         <div>
-          <p class="kicker">Our services</p>
-          <h2>What we do</h2>
+          <span class="eyebrow">What We Do</span>
+          <h2 class="display-lg">Six disciplines. <em>One</em> crew.</h2>
         </div>
-        <a href="services.html" class="link-arrow">Dedicated services page →</a>
-      </div>
-      <div class="services__grid">
-        <div class="services__side">
-          <img src="assets/gallery/work-5.jpg" alt="Speaker using a wireless microphone at a podium">
-          <img src="assets/gallery/portrait-3.jpg" alt="Podium and red carpet setup" class="services__side-2">
-        </div>
-        <ol class="service-list">
-          <li>
-            <span class="service-list__no">01</span>
-            <div>
-              <h3>Sound &amp; PA systems for hire</h3>
-              <p>Clear sound for corporate functions, concerts, weddings and public gatherings. Speakers, mixers and wireless mics, set up and run by our own team.</p>
-            </div>
-          </li>
-          <li>
-            <span class="service-list__no">02</span>
-            <div>
-              <h3>Videography &amp; livestreaming</h3>
-              <p>Professional video coverage and live broadcasting, so guests who can't be there never miss a moment.</p>
-            </div>
-          </li>
-          <li>
-            <span class="service-list__no">03</span>
-            <div>
-              <h3>Photography</h3>
-              <p>Weddings, events and professional shoots, captured with care and delivered ready to share.</p>
-            </div>
-          </li>
-          <li>
-            <span class="service-list__no">04</span>
-            <div>
-              <h3>Deejaying &amp; emceeing</h3>
-              <p>DJs and MCs who read the room, keep the programme moving and keep the crowd on its feet.</p>
-            </div>
-          </li>
-          <li>
-            <span class="service-list__no">05</span>
-            <div>
-              <h3>Events coverage</h3>
-              <p>Full documentation of your event from start to finish, with live updates for your audience.</p>
-            </div>
-          </li>
-          <li>
-            <span class="service-list__no">06</span>
-            <div>
-              <h3>Technical &amp; creative trainings</h3>
-              <p>Hands-on training for anyone looking to sharpen their skills in sound, DJing, photography or video.</p>
-            </div>
-          </li>
-        </ol>
-      </div>
-    </div>
-  </section>
-
-  <!-- Selected Work / Gallery (Full) -->
-  <section class="work" id="work">
-    <div class="wrap">
-      <div class="section-head">
-        <div>
-          <p class="kicker">Our work</p>
-          <h2>Selected work</h2>
-        </div>
-        <a href="work.html" class="link-arrow">Dedicated work page →</a>
-      </div>
-      <div class="gallery" id="gallery">
-        <a href="assets/gallery/hero-event.jpg" class="gallery__item gallery__item--wide"><img src="assets/gallery/hero-event.jpg" alt="The Divine Budget Entertainment team" loading="lazy"></a>
-        <a href="assets/gallery/portrait-2.jpg" class="gallery__item gallery__item--tall"><img src="assets/gallery/portrait-2.jpg" alt="Team member beside the Divine Budget banner" loading="lazy"></a>
-        <a href="assets/gallery/work-4.jpg" class="gallery__item"><img src="assets/gallery/work-4.jpg" alt="MC addressing guests at a podium" loading="lazy"></a>
-        <a href="assets/gallery/work-3.jpg" class="gallery__item"><img src="assets/gallery/work-3.jpg" alt="Outdoor address in Thika" loading="lazy"></a>
-        <a href="assets/gallery/portrait-3.jpg" class="gallery__item gallery__item--tall"><img src="assets/gallery/portrait-3.jpg" alt="Podium and red carpet setup" loading="lazy"></a>
-        <a href="assets/gallery/work-8.jpg" class="gallery__item"><img src="assets/gallery/work-8.jpg" alt="Team with event partners" loading="lazy"></a>
-        <a href="assets/gallery/work-6.jpg" class="gallery__item"><img src="assets/gallery/work-6.jpg" alt="Guests of honour on the red carpet" loading="lazy"></a>
-        <a href="assets/gallery/work-7.jpg" class="gallery__item gallery__item--wide"><img src="assets/gallery/work-7.jpg" alt="Dedication ceremony" loading="lazy"></a>
-        <a href="assets/gallery/work-2.jpg" class="gallery__item gallery__item--wide"><img src="assets/gallery/work-2.jpg" alt="Dancers performing at a Tower Sacco event" loading="lazy"></a>
-        <a href="assets/gallery/portrait-1.jpg" class="gallery__item gallery__item--tall"><img src="assets/gallery/portrait-1.jpg" alt="Divine Budget team beside the services banner" loading="lazy"></a>
-        <a href="assets/gallery/work-5.jpg" class="gallery__item"><img src="assets/gallery/work-5.jpg" alt="Speaker using a wireless microphone" loading="lazy"></a>
-        <a href="assets/gallery/work-1.jpg" class="gallery__item"><img src="assets/gallery/work-1.jpg" alt="Divine Budget crew in uniform" loading="lazy"></a>
-        <a href="assets/gallery/work-9.jpg" class="gallery__item gallery__item--wide"><img src="assets/gallery/work-9.jpg" alt="The full crew with dancers and partners" loading="lazy"></a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Lightbox for Gallery -->
-  <div class="lightbox" id="lightbox" hidden>
-    <button class="lightbox__close" aria-label="Close">×</button>
-    <img src="" alt="">
-  </div>
-
-  <!-- About Us (Full) -->
-  <section class="about" id="about">
-    <div class="wrap about__grid">
-      <div>
-        <p class="kicker">About us</p>
-        <h2 class="about__title">We focus on building lasting, sentimental and impactful experiences.</h2>
-      </div>
-      <div class="about__body">
-        <p>We craft experiences that leave a lasting impression. From heartfelt family moments to big corporate days, our focus is on creating connections that people remember.</p>
-        <p>Team up with real entertainment experts. Whether it's music, film, events or digital media, our people bring creativity and experience to every job, and they show up on time, in uniform, ready to work.</p>
-        <p>Our commitment is to deliver on our promise to our clients and the general populace.</p>
-        <p><a href="about.html" class="link-arrow">Dedicated about page →</a></p>
-      </div>
-    </div>
-    <figure class="about__photo">
-      <img src="assets/gallery/work-9.jpg" alt="The full Divine Budget Entertainment crew" loading="lazy">
-    </figure>
-  </section>
-
-  <!-- One team, start to finish -->
-  <section class="split">
-    <div class="wrap split__grid">
-      <img src="assets/gallery/hero-event.jpg" alt="Divine Budget Entertainment team members in branded vests" loading="lazy">
-      <div>
-        <h2>One team, start to finish</h2>
-        <p>Sound, DJs, MCs, photographers and videographers all under one roof. That means one call to plan your event and one crew on the day who already know how to work together.</p>
-        <p>We serve clients all over Kenya, from family celebrations to corporate launches, schools and community fundraisers.</p>
-        <a href="services.html" class="link-arrow">See what we do →</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Clients (Full) -->
-  <section class="clients" id="clients">
-    <div class="wrap">
-      <div class="section-head">
-        <div>
-          <p class="kicker">Clients</p>
-          <h2>Who we work with</h2>
-        </div>
-        <a href="clients.html" class="link-arrow">Dedicated clients page →</a>
-      </div>
-      <ul class="logos">
-        <li><img src="assets/clients/tower-logo.png" alt="Tower Sacco"></li>
-        <li><img src="assets/clients/sigona-logo.png" alt="Sigona Golf Club"></li>
-        <li><img src="assets/clients/thika-greens-logo.jpg" alt="Thika Greens Golf Resort"></li>
-        <li><img src="assets/clients/elisa-logo.png" alt="Elisa Travel Agency"></li>
-        <li><img src="assets/clients/epic-logo.jpg" alt="Epic Academy Thika"></li>
-        <li><img src="assets/clients/greenmap-logo.jpg" alt="Green Map Foundation"></li>
-        <li><img src="assets/clients/goshen-logo.jpg" alt="Goshen Medical Technical College"></li>
-        <li><img src="assets/clients/milestone-logo.jpg" alt="Milestone Institute"></li>
-        <li><img src="assets/clients/jfc-logo.png" alt="James Flavian Chege Munene College of Health Sciences"></li>
-        <li><img src="assets/clients/diversity-logo.jpg" alt="Diversity Microcredit"></li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- Testimonials (Full) -->
-  <section class="quotes">
-    <div class="wrap">
-      <div class="section-head">
-        <h2>What our clients say</h2>
-        <p>Our work speaks for itself. But our clients say it best.</p>
+        <a href="services.html" class="link-editorial">Service Details →</a>
       </div>
 
-      <figure class="quote-main">
-        <img src="assets/testimonials/gabriel-mureithia.png" alt="Gabriel Mureithia">
-        <div>
-          <blockquote>“Divine Budget Entertainment has been a game-changer in our journey. Their expertise in events coverage and entertainment has elevated our brand, ensuring every moment is captured with precision and creativity. Their professionalism, dedication, and ability to bring visions to life have been instrumental in our success. We couldn't ask for a better partner!”</blockquote>
-          <figcaption><strong>Gabriel Mureithia</strong> CEO and MD, Best Budget ICT Solutions</figcaption>
-        </div>
-      </figure>
-
-      <div class="quote-row">
-        <figure class="quote">
-          <blockquote>“Every time I have engaged Divine Budget Entertainment on a project, they have consistently brought their A-game. I cannot be more proud of their service delivery.”</blockquote>
-          <figcaption><img src="assets/testimonials/joseph-kamau.png" alt=""><span><strong>Joseph Kamau</strong>Tech Lead, Sacco World</span></figcaption>
-        </figure>
-        <figure class="quote">
-          <blockquote>“Divine Budget Entertainment has been a reliable partner in bringing our vision to reality. Working with them has been an incredible experience of learning and growth.”</blockquote>
-          <figcaption><img src="assets/testimonials/moreen-nyamwange.jpg" alt=""><span><strong>Moreen Nyamwange</strong>Chief Operations Officer, Deveneva</span></figcaption>
-        </figure>
-        <figure class="quote">
-          <blockquote>“Quality service delivered in style and on time. That is the language the team at Divine Budget Entertainment speak. Professionalism at its best and entertainment galore.”</blockquote>
-          <figcaption><img src="assets/testimonials/george-otieno.jpg" alt=""><span><strong>George Otieno</strong>CEO, Optylax Media</span></figcaption>
-        </figure>
-      </div>
-    </div>
-  </section>
-
-  <!-- Contact & Quote Form (Full) -->
-  <section class="contact" id="contact">
-    <div class="wrap">
-      <div class="section-head">
-        <div>
-          <p class="kicker">Contact</p>
-          <h2>Get in touch &amp; request a quote</h2>
-        </div>
-        <a href="contact.html" class="link-arrow">Dedicated contact page →</a>
-      </div>
-      <div class="contact__grid">
-        <div class="contact__info">
-          <dl>
-            <dt>Phone</dt><dd><a href="tel:+254725027263">0725 027 263</a></dd>
-            <dt>WhatsApp</dt><dd><a href="https://wa.me/254725027263" target="_blank" rel="noopener">Chat with us</a></dd>
-            <dt>Instagram</dt><dd><a href="https://www.instagram.com/divinebudget_entertaiment/" target="_blank" rel="noopener">@divinebudget_entertaiment</a></dd>
-            <dt>Coverage</dt><dd>Clients all over Kenya</dd>
-          </dl>
-          <img src="assets/gallery/portrait-2.jpg" alt="Divine Budget team member beside the services banner" class="contact__photo">
-        </div>
-
-        <form class="form" id="quoteForm">
-          <div class="form__row">
-            <label>Your name<input type="text" name="name" required></label>
-            <label>Phone number<input type="tel" name="phone" required></label>
+      <div class="disciplines-grid">
+        <a href="services.html#sound" class="discipline-card reveal">
+          <img src="assets/media/photos/stage-concert-wide.jpg" alt="Sound and PA systems for hire">
+          <span class="discipline-card__num">01</span>
+          <div class="discipline-card__body">
+            <h3>Sound &amp; PA Hire</h3>
+            <p>DB line-array stacks, wireless mics &amp; live FOH engineers.</p>
           </div>
-          <div class="form__row">
-            <label>Type of event
-              <select name="event">
-                <option>Wedding</option>
-                <option>Uthoni / Ruracio</option>
-                <option>Corporate / Product launch</option>
-                <option>School event</option>
-                <option>Birthday party</option>
-                <option>Burial</option>
-                <option>Fundraising</option>
-                <option>Training</option>
-                <option>Other</option>
-              </select>
-            </label>
-            <label>Date<input type="date" name="date"></label>
+        </a>
+
+        <a href="services.html#video" class="discipline-card reveal">
+          <img src="assets/media/photos/wedding-stage-celebration.jpg" alt="Videography and livestreaming">
+          <span class="discipline-card__num">02</span>
+          <div class="discipline-card__body">
+            <h3>4K Video &amp; Livestream</h3>
+            <p>Cinema films &amp; multi-cam broadcasts for guests abroad.</p>
           </div>
-          <label>Venue / town<input type="text" name="venue"></label>
-          <label>What do you need?<textarea name="message" rows="5" placeholder="e.g. PA system and DJ for about 200 guests"></textarea></label>
-          <button type="submit" class="btn btn--red">Send via WhatsApp</button>
-          <p class="form__hint">This opens WhatsApp with your details filled in.</p>
+        </a>
+
+        <a href="services.html#photo" class="discipline-card reveal">
+          <img src="assets/media/photos/wedding-groomsmen-editorial.jpg" alt="Event and wedding photography">
+          <span class="discipline-card__num">03</span>
+          <div class="discipline-card__body">
+            <h3>Photography</h3>
+            <p>Luminous portraits &amp; candid storytelling ready to share.</p>
+          </div>
+        </a>
+
+        <a href="services.html#dj" class="discipline-card reveal">
+          <img src="assets/media/photos/pioneer-decks-dark.jpg" alt="Deejaying and emceeing">
+          <span class="discipline-card__num">04</span>
+          <div class="discipline-card__body">
+            <h3>DJs &amp; Emcees</h3>
+            <p>Pioneer pro decks &amp; hosts who keep the room electric.</p>
+          </div>
+        </a>
+
+        <a href="services.html#coverage" class="discipline-card reveal">
+          <img src="assets/media/photos/ruracio-wide-pavilion.jpg" alt="Full events coverage">
+          <span class="discipline-card__num">05</span>
+          <div class="discipline-card__body">
+            <h3>Full Event Coverage</h3>
+            <p>Turnkey audio, DJ, MC &amp; cameras under one timeline.</p>
+          </div>
+        </a>
+
+        <a href="services.html#training" class="discipline-card reveal">
+          <img src="assets/media/photos/dj-booth-garden.jpg" alt="Technical and creative trainings">
+          <span class="discipline-card__num">06</span>
+          <div class="discipline-card__body">
+            <h3>Creative Trainings</h3>
+            <p>Hands-on mentorship in sound, DJing, photo &amp; video.</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 Live Motion Reels Strip -->
+  <section class="reels-sec" id="reels">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <span class="eyebrow">Live Motion</span>
+          <h2 class="display-lg">Event <em>reels</em>.</h2>
+        </div>
+        <button type="button" class="link-editorial" style="background:none;border-top:0;border-left:0;border-right:0;cursor:pointer;" data-open-reel="celebration">Play With Sound ▶</button>
+      </div>
+
+      <div class="reels-grid">
+        <article class="reel-card reveal" data-open-reel="dj-night">
+          <video muted loop playsinline preload="metadata" poster="assets/media/posters/reel-dj-night.jpg"><source src="assets/media/reels/reel-dj-night.mp4" type="video/mp4"></video>
+          <div class="reel-card__shade"></div>
+          <span class="reel-play-badge"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+          <div class="reel-card__bottom"><h3 class="reel-card__title">After-Dark DJ Set</h3></div>
+        </article>
+
+        <article class="reel-card reveal" data-open-reel="first-dance">
+          <video muted loop playsinline preload="metadata" poster="assets/media/posters/reel-first-dance.jpg"><source src="assets/media/reels/reel-first-dance.mp4" type="video/mp4"></video>
+          <div class="reel-card__shade"></div>
+          <span class="reel-play-badge"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+          <div class="reel-card__bottom"><h3 class="reel-card__title">The First Dance</h3></div>
+        </article>
+
+        <article class="reel-card reveal" data-open-reel="live-stage">
+          <video muted loop playsinline preload="metadata" poster="assets/media/posters/reel-live-stage.jpg"><source src="assets/media/reels/reel-live-stage.mp4" type="video/mp4"></video>
+          <div class="reel-card__shade"></div>
+          <span class="reel-play-badge"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+          <div class="reel-card__bottom"><h3 class="reel-card__title">Live Stage &amp; Sound</h3></div>
+        </article>
+
+        <article class="reel-card reveal" data-open-reel="celebration">
+          <video muted loop playsinline preload="metadata" poster="assets/media/posters/reel-celebration.jpg"><source src="assets/media/reels/reel-celebration.mp4" type="video/mp4"></video>
+          <div class="reel-card__shade"></div>
+          <span class="reel-play-badge"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+          <div class="reel-card__bottom"><h3 class="reel-card__title">Ruracio Stage Joy</h3></div>
+        </article>
+
+        <article class="reel-card reveal" data-open-reel="garden-setup">
+          <video muted loop playsinline preload="metadata" poster="assets/media/posters/reel-garden-setup.jpg"><source src="assets/media/reels/reel-garden-setup.mp4" type="video/mp4"></video>
+          <div class="reel-card__shade"></div>
+          <span class="reel-play-badge"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+          <div class="reel-card__bottom"><h3 class="reel-card__title">Garden Pavilion PA</h3></div>
+        </article>
+
+        <article class="reel-card reveal" data-open-reel="convocation">
+          <video muted loop playsinline preload="metadata" poster="assets/media/posters/reel-convocation.jpg"><source src="assets/media/reels/reel-convocation.mp4" type="video/mp4"></video>
+          <div class="reel-card__shade"></div>
+          <span class="reel-play-badge"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+          <div class="reel-card__bottom"><h3 class="reel-card__title">Graduation Coverage</h3></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ALL 118 PHOTOS & IMAGES GALLERY WALL -->
+  <section class="portfolio-sec" id="work">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <span class="eyebrow">Complete Gallery</span>
+          <h2 class="display-lg">Every moment, <em>captured</em>.</h2>
+        </div>
+        <a href="work.html" class="link-editorial">Dedicated Portfolio Page →</a>
+      </div>
+
+      <div class="filter-bar reveal" role="group" aria-label="Filter photos">
+        <button type="button" class="filter-btn is-active" data-filter="all" data-label="All Photos">All Photos</button>
+        <button type="button" class="filter-btn" data-filter="weddings" data-label="Weddings & Ruracio">Weddings &amp; Ruracio</button>
+        <button type="button" class="filter-btn" data-filter="venues" data-label="Venues & Decor">Venues &amp; Decor</button>
+        <button type="button" class="filter-btn" data-filter="sound" data-label="Sound & Stage">Sound &amp; Stage</button>
+        <button type="button" class="filter-btn" data-filter="dj" data-label="DJ & MC">DJ &amp; MC</button>
+        <button type="button" class="filter-btn" data-filter="corporate" data-label="Corporate & Crew">Corporate &amp; Crew</button>
+      </div>
+
+      <!-- Dynamically populated with all 118 unique photos from gallery-manifest.js -->
+      <div class="photo-wall" id="allPhotosGrid"></div>
+    </div>
+  </section>
+
+  <!-- Warm Paper Contrast Band: 10 Client Logos & Concise Endorsements -->
+  <section class="section-paper" id="clients">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <span class="eyebrow eyebrow--paper">Trusted By</span>
+          <h2 class="display-lg">Partners &amp; <em>venues</em>.</h2>
+        </div>
+        <a href="clients.html" class="link-editorial">All Reviews →</a>
+      </div>
+
+      <ul class="client-logos-grid reveal">
+        <li><img src="assets/clients/tower-logo.png" alt="Tower Sacco" loading="lazy"></li>
+        <li><img src="assets/clients/sigona-logo.png" alt="Sigona Golf Club" loading="lazy"></li>
+        <li><img src="assets/clients/thika-greens-logo.jpg" alt="Thika Greens Golf Resort" loading="lazy"></li>
+        <li><img src="assets/clients/elisa-logo.png" alt="Elisa Travel Agency" loading="lazy"></li>
+        <li><img src="assets/clients/epic-logo.jpg" alt="Epic Academy Thika" loading="lazy"></li>
+        <li><img src="assets/clients/greenmap-logo.jpg" alt="Green Map Foundation" loading="lazy"></li>
+        <li><img src="assets/clients/goshen-logo.jpg" alt="Goshen Medical Technical College" loading="lazy"></li>
+        <li><img src="assets/clients/milestone-logo.jpg" alt="Milestone Institute" loading="lazy"></li>
+        <li><img src="assets/clients/jfc-logo.png" alt="JFC Munene College of Health Sciences" loading="lazy"></li>
+        <li><img src="assets/clients/diversity-logo.jpg" alt="Diversity Microcredit" loading="lazy"></li>
+      </ul>
+
+      <div class="quotes-grid">
+        <figure class="quote-card reveal">
+          <blockquote>“Their expertise in events coverage and entertainment elevated our brand, capturing every moment with precision and creativity.”</blockquote>
+          <figcaption class="quote-card__person">
+            <img src="assets/testimonials/gabriel-mureithia.png" alt="Gabriel Mureithia" loading="lazy">
+            <div><strong>Gabriel Mureithia</strong><span>CEO &amp; MD, Best Budget ICT Solutions</span></div>
+          </figcaption>
+        </figure>
+
+        <figure class="quote-card reveal">
+          <blockquote>“Quality service delivered in style and on time. Professionalism at its best and entertainment galore.”</blockquote>
+          <figcaption class="quote-card__person">
+            <img src="assets/testimonials/george-otieno.jpg" alt="George Otieno" loading="lazy">
+            <div><strong>George Otieno</strong><span>CEO, Optylax Media</span></div>
+          </figcaption>
+        </figure>
+
+        <figure class="quote-card reveal">
+          <blockquote>“Every time I have engaged Divine Budget Entertainment, they have consistently brought their A-game.”</blockquote>
+          <figcaption class="quote-card__person">
+            <img src="assets/testimonials/joseph-kamau.png" alt="Joseph Kamau" loading="lazy">
+            <div><strong>Joseph Kamau</strong><span>Tech Lead, Sacco World</span></div>
+          </figcaption>
+        </figure>
+
+        <figure class="quote-card reveal">
+          <blockquote>“A reliable partner in bringing our vision to reality — an incredible experience from start to finish.”</blockquote>
+          <figcaption class="quote-card__person">
+            <img src="assets/testimonials/moreen-nyamwange.jpg" alt="Moreen Nyamwange" loading="lazy">
+            <div><strong>Moreen Nyamwange</strong><span>COO, Deveneva</span></div>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Streamlined Visual Quote Builder -->
+  <section class="proposal-sec" id="proposal">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <span class="eyebrow">Book Your Date</span>
+          <h2 class="display-lg">Request a <em>proposal</em>.</h2>
+        </div>
+      </div>
+
+      <div class="proposal-grid">
+        <div class="visual-contact-box reveal">
+          <img src="assets/media/photos/night-tent-lighting.jpg" alt="Evening tent lighting by Divine Budget Entertainment" loading="lazy">
+          <div class="visual-contact-box__inner">
+            <span class="eyebrow">Direct Line · All 47 Counties</span>
+            <div><a href="tel:+254725027263" class="visual-contact-box__phone">0725 027 263</a></div>
+            <p style="color:var(--fg-muted); margin-bottom:18px;">WhatsApp · <a href="https://www.instagram.com/divinebudget_entertaiment/" target="_blank" rel="noopener" style="text-decoration:underline;">@divinebudget_entertaiment</a></p>
+            <a href="https://wa.me/254725027263" target="_blank" rel="noopener" class="btn btn--ghost">Chat on WhatsApp →</a>
+          </div>
+        </div>
+
+        <form class="config-form reveal" id="quoteForm">
+          <div>
+            <span class="config-label">Occasion</span>
+            <div class="chip-selector" data-chip-group="event" data-multi="false">
+              <button type="button" class="chip-btn is-selected" data-value="Wedding / Ruracio">Wedding / Ruracio</button>
+              <button type="button" class="chip-btn" data-value="Corporate / Launch">Corporate</button>
+              <button type="button" class="chip-btn" data-value="Birthday / Gala">Birthday / Gala</button>
+              <button type="button" class="chip-btn" data-value="Graduation / School">Graduation</button>
+              <button type="button" class="chip-btn" data-value="Memorial / Burial">Memorial</button>
+              <button type="button" class="chip-btn" data-value="Training">Training</button>
+            </div>
+          </div>
+
+          <div>
+            <span class="config-label">Services Needed</span>
+            <div class="chip-selector" data-chip-group="services" data-multi="true">
+              <button type="button" class="chip-btn is-selected" data-value="Sound & PA">Sound &amp; PA</button>
+              <button type="button" class="chip-btn is-selected" data-value="DJ & MC">DJ &amp; MC</button>
+              <button type="button" class="chip-btn" data-value="4K Video & Livestream">Video &amp; Livestream</button>
+              <button type="button" class="chip-btn" data-value="Photography">Photography</button>
+              <button type="button" class="chip-btn" data-value="Full Coverage">Full Package</button>
+            </div>
+          </div>
+
+          <div class="field-row">
+            <div class="field"><input type="text" name="name" placeholder="Your name *" required></div>
+            <div class="field"><input type="tel" name="phone" placeholder="Phone number *" required></div>
+          </div>
+
+          <div class="field-row">
+            <div class="field"><input type="date" name="date"></div>
+            <div class="field"><input type="text" name="venue" placeholder="Venue / Town"></div>
+          </div>
+
+          <div class="field">
+            <textarea name="message" rows="3" placeholder="Guest count or brief notes..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn--gold">Send via WhatsApp →</button>
         </form>
       </div>
     </div>
   </section>
 
-  <!-- Call Band -->
-  <section class="band">
-    <div class="wrap band__inner">
-      <h2>Ready to capture your moments?</h2>
-      <a href="tel:+254725027263" class="band__phone">0725 027 263</a>
+  <!-- Closing Visual Scene -->
+  <section class="closing-scene">
+    <img src="assets/media/photos/ruracio-wide-pavilion.jpg" alt="Luxury pavilion production" class="closing-scene__bg" loading="lazy">
+    <div class="closing-scene__scrim"></div>
+    <div class="closing-scene__content reveal">
+      <span class="eyebrow">Every Great Event Begins With a Conversation</span>
+      <h2 class="display-lg" style="margin-bottom:26px;">Let’s create something <em>extraordinary</em>.</h2>
+      <a href="tel:+254725027263" class="btn btn--gold">Call 0725 027 263 →</a>
     </div>
   </section>
 
 </main>
 
-<footer class="footer">
-  <div class="wrap footer__inner">
-    <img src="assets/logo.jpg" alt="Divine Budget Entertainment" class="footer__logo">
-    <p>© 2026 Divine Budget Entertainment. All rights reserved.</p>
-    <p><a href="tel:+254725027263">0725 027 263</a> · <a href="https://www.instagram.com/divinebudget_entertaiment/" target="_blank" rel="noopener">Instagram</a></p>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="assets/logo-dark.png" alt="Divine Budget Entertainment" class="footer-brand__logo">
+        <p>Sound, DJs, MCs, 4K cinema, livestreaming &amp; photography across Kenya.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul class="footer-links">
+          <li><a href="services.html">Services</a></li>
+          <li><a href="work.html">Full 118-Photo Portfolio</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="clients.html">Clients</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul class="footer-links">
+          <li><a href="tel:+254725027263">0725 027 263</a></li>
+          <li><a href="https://wa.me/254725027263" target="_blank" rel="noopener">WhatsApp Concierge</a></li>
+          <li><a href="https://www.instagram.com/divinebudget_entertaiment/" target="_blank" rel="noopener">@divinebudget_entertaiment</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Divine Budget Entertainment. All rights reserved.</p>
+      <p>Nairobi · Thika · Nationwide</p>
+    </div>
   </div>
 </footer>
 
-<div class="wa-widget" id="waWidget">
-  <div class="wa-popup" id="waPopup" aria-hidden="true">
-    <div class="wa-popup__header">
-      <img src="assets/logo.jpg" alt="Divine Budget Entertainment" class="wa-popup__avatar">
-      <div class="wa-popup__title">
-        <strong>Divine Budget Ent.</strong>
-        <span><span class="wa-online-dot"></span> Online · Replies promptly</span>
+<!-- Cinema Screening Modal -->
+<div class="cinema-modal" id="cinemaModal" hidden role="dialog" aria-modal="true" aria-labelledby="cinemaModalTitle">
+  <div class="cinema-modal__dialog">
+    <button type="button" class="modal-close" id="cinemaModalClose" aria-label="Close">×</button>
+    <div class="cinema-modal__player"><video id="cinemaModalVideo" controls playsinline></video></div>
+    <div class="cinema-modal__sidebar">
+      <div>
+        <span class="eyebrow">Event Cinema</span>
+        <h3 class="display-md" id="cinemaModalTitle">Ruracio &amp; Wedding Celebration</h3>
+        <div class="reel-playlist" id="cinemaPlaylist"></div>
       </div>
-      <button class="wa-popup__close" id="waClose" aria-label="Close chat">×</button>
-    </div>
-    <div class="wa-popup__body">
-      <div class="wa-bubble">
-        <p>Hello! 👋 Planning an event or need sound, DJ, or camera crew?</p>
-        <p>Chat directly with our team on WhatsApp for fast pricing and availability.</p>
-        <span class="wa-time">Just now</span>
-      </div>
-    </div>
-    <div class="wa-popup__footer">
-      <a href="https://wa.me/254725027263?text=Hi%20Divine%20Budget%20Entertainment,%20I'd%20like%20to%20inquire%20about%20your%20services." target="_blank" rel="noopener" class="wa-btn">
-        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
-        Chat on WhatsApp
-      </a>
+      <a href="#proposal" class="btn btn--gold" onclick="document.getElementById('cinemaModalClose').click()">Request This Setup →</a>
     </div>
   </div>
+</div>
 
-  <button class="wa-trigger" id="waTrigger" aria-label="Open WhatsApp chat" aria-expanded="false">
+<!-- Full-Res Lightbox (All 118 Photos) -->
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <button type="button" class="modal-close" id="lightboxClose" aria-label="Close">×</button>
+  <button type="button" class="lightbox__nav lightbox__nav--prev" id="lightboxPrev" aria-label="Previous">←</button>
+  <img src="" alt="" class="lightbox__img" id="lightboxImg">
+  <button type="button" class="lightbox__nav lightbox__nav--next" id="lightboxNext" aria-label="Next">→</button>
+  <div class="lightbox__bar">
+    <span id="lightboxCounter">001 / 118</span>
+    <span>·</span>
+    <span id="lightboxCaption"></span>
+  </div>
+</div>
+
+<!-- Floating WhatsApp -->
+<div class="wa-widget" id="waWidget">
+  <div class="wa-popup" id="waPopup">
+    <div class="wa-popup__header">
+      <img src="assets/logo.jpg" alt="Divine Budget" class="wa-popup__avatar">
+      <div class="wa-popup__title"><strong>Divine Budget Ent.</strong><span>● Online</span></div>
+      <button type="button" class="wa-popup__close" id="waClose">×</button>
+    </div>
+    <div class="wa-popup__body">Planning an event? Chat directly with our team on WhatsApp for fast pricing.</div>
+    <div class="wa-popup__footer">
+      <a href="https://wa.me/254725027263?text=Hi%20Divine%20Budget%20Entertainment,%20I'd%20like%20a%20quote." target="_blank" rel="noopener" class="wa-btn">Chat on WhatsApp</a>
+    </div>
+  </div>
+  <button type="button" class="wa-trigger" id="waTrigger" aria-label="Open WhatsApp">
     <span class="wa-trigger__badge" id="waBadge">1</span>
-    <svg viewBox="0 0 24 24" width="30" height="30" fill="#ffffff"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+    <svg viewBox="0 0 24 24" width="26" height="26" fill="#fff"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654z"/></svg>
   </button>
 </div>
 
-<script src="app.js"></script>
+<script src="assets/media/gallery-manifest.js?v=3.0"></script>
+<script src="app.js?v=3.0"></script>
 </body>
 </html>

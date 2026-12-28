@@ -1,21 +1,26 @@
 # Divine Budget Entertainment Website
 
-Official website for **Divine Budget Entertainment** — a premier events & entertainment company in Kenya specializing in Sound & PA systems for hire, Videography & Livestreaming, Photography, DJ & MC services, Event Coverage, and Trainings.
+Luxury dark-cinema & editorial multi-page website for **Divine Budget Entertainment** — Kenya's full-service event production house specializing in **Sound & PA Systems for Hire**, **4K Videography & Livestreaming**, **Event & Wedding Photography**, **Deejaying & Emceeing**, **360° Events Coverage**, and **Technical & Creative Trainings**.
 
-## Features
-- **Modern Multi-Page Architecture**:
-  - `index.html`: Comprehensive showcase homepage with hero, track record numbers, services overview, curated work gallery, about us, client logos, testimonials, quote form, and contact info.
-  - `services.html`: Detailed service breakdown across all 6 core offerings and covered event types.
-  - `work.html`: Real event photography gallery with click-to-enlarge lightbox modal.
-  - `about.html`: Company mission, values, and crew showcase.
-  - `clients.html`: Partner logos in full brand colour and client testimonials.
-  - `contact.html`: Direct phone, WhatsApp, Instagram links, and an interactive WhatsApp booking form.
-- **WhatsApp Chat Popup Widget**: Floating interactive WhatsApp popup and trigger button linking directly to `+254 725 027 263`.
-- **Responsive Design**: Fast, lightweight, pure HTML/CSS/JS without bulky frameworks.
-- **Typography**: Oswald (Display/Headings) and Work Sans (Body).
+## Design & Architecture
+- **Aesthetic Direction**: Warm obsidian-and-champagne-gold dark cinema (`#0a0908` / `#12110f` / `#c59d5f` / `#faf8f4`) paired with Divine Budget Entertainment's signature soundwave crimson (`#e3262c`), 35mm film-grain texture, `Playfair Display` + `Plus Jakarta Sans` + `JetBrains Mono` typography, and high-contrast warm ivory (`#faf7f2`) editorial contrast bands.
+- **Interactive Widgets**:
+  - **Full-Viewport Cinema Video Hero + PiP Showreel Launcher**: Live stage celebration video backdrop, frosted hardware credit tag, and floating Picture-in-Picture highlight reel launcher.
+  - **6-Channel Production Console**: Hardware mixer-inspired discipline switcher (`CH 01` – `CH 06`) with live photo, technical rig bar, deliverables, and deep-linked booking triggers.
+  - **Cinema Screening Room Modal & 6 Event Video Reels**: Hardware-optimized H.264 event reels with chapter playlist and unmuted playback.
+  - **Filterable 22-Photo Production Archive & Keyboard Lightbox**: Category filters (`Weddings & Ruracio`, `Sound & Stage`, `DJ & Emcee`, `Venues & Corporate`) and full-screen lightbox (`←` / `→` / `Esc`).
+  - **Scroll-Illuminated Manifesto & Gold Vertical Process Timeline**: Word-by-word scroll reveal and dynamic gold progress rail (`01` – `04`).
+  - **Interactive Proposal & WhatsApp Quote Configurator**: Pill selectors for Event Type, Guest Attendance, and Multi-Select Disciplines pre-formatting structured briefs directly to `+254 725 027 263`.
+
+## Pages
+- `index.html`: Flagship storytelling homepage
+- `services.html`: 6-discipline architectural catalog & production rig breakdown
+- `work.html`: 6 playable event video reels + 22-photo filterable gallery
+- `about.html`: Company ethos, uniformed crew showcase, track record & workflow
+- `clients.html`: 10 partner/venue logos, executive endorsements & sector highlights
+- `contact.html`: Interactive WhatsApp proposal configurator, direct hotline & booking FAQ
 
 ## Running Locally
-You can serve the static site using any local HTTP server:
 ```bash
 python3 -m http.server 8080
 ```
