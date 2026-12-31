@@ -1,9 +1,9 @@
-# Divine Budget Entertainment Website
+# Best Divine Entertainment Website
 
-Luxury dark-cinema & editorial multi-page website for **Divine Budget Entertainment** — Kenya's full-service event production house specializing in **Sound & PA Systems for Hire**, **4K Videography & Livestreaming**, **Event & Wedding Photography**, **Deejaying & Emceeing**, **360° Events Coverage**, and **Technical & Creative Trainings**.
+Luxury dark-cinema & editorial multi-page website for **Best Divine Entertainment** — Kenya's full-service event production house specializing in **Sound & PA Systems for Hire**, **4K Videography & Livestreaming**, **Event & Wedding Photography**, **Deejaying & Emceeing**, **360° Events Coverage**, and **Technical & Creative Trainings**.
 
 ## Design & Architecture
-- **Aesthetic Direction**: Warm obsidian-and-champagne-gold dark cinema (`#0a0908` / `#12110f` / `#c59d5f` / `#faf8f4`) paired with Divine Budget Entertainment's signature soundwave crimson (`#e3262c`), 35mm film-grain texture, `Playfair Display` + `Plus Jakarta Sans` + `JetBrains Mono` typography, and high-contrast warm ivory (`#faf7f2`) editorial contrast bands.
+- **Aesthetic Direction**: Warm obsidian-and-champagne-gold dark cinema (`#0a0908` / `#12110f` / `#c59d5f` / `#faf8f4`) paired with Best Divine Entertainment's signature soundwave crimson (`#e3262c`), 35mm film-grain texture, `Playfair Display` + `Plus Jakarta Sans` + `JetBrains Mono` typography, and high-contrast warm ivory (`#faf7f2`) editorial contrast bands.
 - **Interactive Widgets**:
   - **Full-Viewport Cinema Video Hero + PiP Showreel Launcher**: Live stage celebration video backdrop, frosted hardware credit tag, and floating Picture-in-Picture highlight reel launcher.
   - **6-Channel Production Console**: Hardware mixer-inspired discipline switcher (`CH 01` – `CH 06`) with live photo, technical rig bar, deliverables, and deep-linked booking triggers.
@@ -28,5 +28,5 @@ Then visit `http://localhost:8080/`.
 
 ## Contacts
 - **Phone**: 0725 027 263
-- **WhatsApp**: [Chat with Divine Budget Entertainment](https://wa.me/254725027263)
+- **WhatsApp**: [Chat with Best Divine Entertainment](https://wa.me/254725027263)
 - **Instagram**: [@divinebudget_entertaiment](https://www.instagram.com/divinebudget_entertaiment/)

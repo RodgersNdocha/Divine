@@ -3,19 +3,19 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Portfolio — All Photos &amp; Reels | Divine Budget Entertainment</title>
-  <meta name="description" content="Complete visual archive of 118 event photographs and 7 cinema reels by Divine Budget Entertainment.">
-  <link rel="icon" href="assets/logo.jpg">
+  <title>Portfolio — All Photos &amp; Reels | Best Divine Entertainment</title>
+  <meta name="description" content="Complete visual archive of 147 event photographs and 7 cinema reels by Best Divine Entertainment.">
+  <link rel="icon" href="assets/logo.jpg?v=3.6">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=3.3">
+  <link rel="stylesheet" href="styles.css?v=4.0">
 </head>
 <body>
 
 <header class="site-header site-header--solid" id="siteHeader">
   <div class="wrap site-header__inner">
-    <a href="index.html" class="brand"><img src="assets/logo-dark.png" alt="Divine Budget Entertainment" class="brand__logo"></a>
+    <a href="index.html" class="brand"><img src="assets/logo-dark.png?v=3.6" alt="Best Divine Entertainment" class="brand__logo"></a>
     <nav class="site-nav" id="siteNav">
       <a href="index.html">Home</a>
       <a href="services.html">Services</a>
@@ -38,7 +38,7 @@
     <img src="assets/media/photos/wedding-stage-celebration.jpg" alt="Bridal party stage celebration" class="page-hero__bg">
     <div class="page-hero__scrim"></div>
     <div class="wrap page-hero__inner">
-      <span class="eyebrow">Portfolio · 118 Photos &amp; 7 Reels</span>
+      <span class="eyebrow">Portfolio · 147 Photos &amp; 8 Reels</span>
       <h1 class="display-xl">Our work in <em>motion</em> &amp; stills.</h1>
     </div>
   </section>
@@ -85,33 +85,45 @@
           <span class="reel-play-badge"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
           <div class="reel-card__bottom"><h3 class="reel-card__title">Garden Pavilion PA</h3></div>
         </article>
+        <article class="reel-card reveal" data-open-reel="convocation">
+          <video muted loop playsinline preload="metadata" poster="assets/media/posters/reel-convocation.jpg"><source src="assets/media/reels/reel-convocation.mp4" type="video/mp4"></video>
+          <div class="reel-card__shade"></div>
+          <span class="reel-play-badge"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+          <div class="reel-card__bottom"><h3 class="reel-card__title">Graduation Coverage</h3></div>
+        </article>
         <article class="reel-card reveal" data-open-reel="sound-rig">
           <video muted loop playsinline preload="metadata" poster="assets/media/posters/reel-sound-rig.jpg"><source src="assets/media/reels/reel-sound-rig.mp4" type="video/mp4"></video>
           <div class="reel-card__shade"></div>
           <span class="reel-play-badge"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
-          <div class="reel-card__bottom"><h3 class="reel-card__title">DB Speaker Rig</h3></div>
+          <div class="reel-card__bottom"><h3 class="reel-card__title">BD Speaker Rig</h3></div>
+        </article>
+        <article class="reel-card reveal" data-open-reel="crew-rigging">
+          <video muted loop playsinline preload="metadata" poster="assets/media/posters/reel-crew-rigging.jpg"><source src="assets/media/reels/reel-crew-rigging.mp4" type="video/mp4"></video>
+          <div class="reel-card__shade"></div>
+          <span class="reel-play-badge"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+          <div class="reel-card__bottom"><h3 class="reel-card__title">Crew PA Rigging</h3></div>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- Complete 118-Photo Archive -->
+  <!-- Complete 147-Photo Archive -->
   <section class="portfolio-sec">
     <div class="wrap">
       <div class="sec-head reveal">
         <div>
           <span class="eyebrow">Full Photography Archive</span>
-          <h2 class="display-lg">All <em>118</em> photographs.</h2>
+          <h2 class="display-lg">All <em>147</em> photographs.</h2>
         </div>
       </div>
 
       <div class="filter-bar reveal" role="group" aria-label="Filter photos">
         <button type="button" class="filter-btn is-active" data-filter="all" data-label="All Photos">All Photos</button>
         <button type="button" class="filter-btn" data-filter="weddings" data-label="Weddings & Ruracio">Weddings &amp; Ruracio</button>
+        <button type="button" class="filter-btn" data-filter="graduations" data-label="Graduations">Graduations</button>
         <button type="button" class="filter-btn" data-filter="venues" data-label="Venues & Decor">Venues &amp; Decor</button>
         <button type="button" class="filter-btn" data-filter="sound" data-label="Sound & Stage">Sound &amp; Stage</button>
-        <button type="button" class="filter-btn" data-filter="dj" data-label="DJ & MC">DJ &amp; MC</button>
-        <button type="button" class="filter-btn" data-filter="corporate" data-label="Corporate & Crew">Corporate &amp; Crew</button>
+        <button type="button" class="filter-btn" data-filter="dj" data-label="DJ, MC & Crew">DJ, MC &amp; Crew</button>
       </div>
 
       <div class="photo-wall" id="allPhotosGrid"></div>
@@ -134,7 +146,7 @@
   <div class="wrap">
     <div class="footer-grid">
       <div class="footer-brand">
-        <img src="assets/logo-dark.png" alt="Divine Budget Entertainment" class="footer-brand__logo">
+        <img src="assets/logo-dark.png?v=3.6" alt="Best Divine Entertainment" class="footer-brand__logo">
         <p>Sound, DJs, MCs, 4K cinema, livestreaming &amp; photography across Kenya.</p>
       </div>
       <div class="footer-col">
@@ -157,7 +169,7 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <p>© 2026 Divine Budget Entertainment. All rights reserved.</p>
+      <p>© 2026 Best Divine Entertainment. All rights reserved.</p>
       <p>Nairobi · Thika · Nationwide</p>
     </div>
   </div>
@@ -184,7 +196,7 @@
   <img src="" alt="" class="lightbox__img" id="lightboxImg">
   <button type="button" class="lightbox__nav lightbox__nav--next" id="lightboxNext" aria-label="Next">→</button>
   <div class="lightbox__bar">
-    <span id="lightboxCounter">001 / 118</span>
+    <span id="lightboxCounter">001 / 147</span>
     <span>·</span>
     <span id="lightboxCaption"></span>
   </div>
@@ -193,8 +205,8 @@
 <div class="wa-widget" id="waWidget">
   <div class="wa-popup" id="waPopup">
     <div class="wa-popup__header">
-      <img src="assets/logo.jpg" alt="Divine Budget" class="wa-popup__avatar">
-      <div class="wa-popup__title"><strong>Divine Budget Ent.</strong><span>● Online</span></div>
+      <img src="assets/logo.jpg?v=3.6" alt="Best Divine" class="wa-popup__avatar">
+      <div class="wa-popup__title"><strong>Best Divine Ent.</strong><span>● Online</span></div>
       <button type="button" class="wa-popup__close" id="waClose">×</button>
     </div>
     <div class="wa-popup__body">Seen a setup you love? Message us on WhatsApp for pricing.</div>
@@ -206,7 +218,7 @@
   </button>
 </div>
 
-<script src="assets/media/gallery-manifest.js?v=3.0"></script>
-<script src="app.js?v=3.0"></script>
+<script src="assets/media/gallery-manifest.js?v=4.0"></script>
+<script src="app.js?v=4.0"></script>
 </body>
 </html>

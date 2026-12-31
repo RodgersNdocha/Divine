@@ -1,5 +1,5 @@
 /* ==========================================================================
-   DIVINE BUDGET ENTERTAINMENT — ROTATING HERO & 118-PHOTO VISUAL ENGINE
+   BEST DIVINE ENTERTAINMENT — ROTATING HERO & 118-PHOTO VISUAL ENGINE
    ========================================================================== */
 
 (() => {
@@ -16,16 +16,25 @@
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 
+  function closeMobileNav() {
+    if (!siteNav || !menuToggle) return;
+    siteNav.classList.remove('is-open');
+    menuToggle.setAttribute('aria-expanded', 'false');
+  }
+
   if (menuToggle && siteNav) {
-    menuToggle.addEventListener('click', () => {
+    menuToggle.addEventListener('click', (e) => {
+      e.stopPropagation();
       const open = siteNav.classList.toggle('is-open');
       menuToggle.setAttribute('aria-expanded', String(open));
     });
     siteNav.querySelectorAll('a').forEach((a) => {
-      a.addEventListener('click', () => {
-        siteNav.classList.remove('is-open');
-        menuToggle.setAttribute('aria-expanded', 'false');
-      });
+      a.addEventListener('click', closeMobileNav);
+    });
+    document.addEventListener('click', (e) => {
+      if (siteNav.classList.contains('is-open') && !siteNav.contains(e.target) && !menuToggle.contains(e.target)) {
+        closeMobileNav();
+      }
     });
   }
 
@@ -266,7 +275,8 @@
     { id: 'live-stage', title: 'Live Stage & Golden Lighting', src: 'assets/media/reels/reel-live-stage.mp4', poster: 'assets/media/posters/reel-live-stage.jpg' },
     { id: 'garden-setup', title: 'Emerald & Ivory Garden Pavilion', src: 'assets/media/reels/reel-garden-setup.mp4', poster: 'assets/media/posters/reel-garden-setup.jpg' },
     { id: 'convocation', title: 'Academic Graduation Coverage', src: 'assets/media/reels/reel-convocation.mp4', poster: 'assets/media/posters/reel-convocation.jpg' },
-    { id: 'sound-rig', title: 'DB Line-Array Sound Rig Showcase', src: 'assets/media/reels/reel-sound-rig.mp4', poster: 'assets/media/posters/reel-sound-rig.jpg' }
+    { id: 'sound-rig', title: 'BD Line-Array Sound Rig Showcase', src: 'assets/media/reels/reel-sound-rig.mp4', poster: 'assets/media/posters/reel-sound-rig.jpg' },
+    { id: 'crew-rigging', title: 'Crew PA & Sound Rigging', src: 'assets/media/reels/reel-crew-rigging.mp4', poster: 'assets/media/posters/reel-crew-rigging.jpg' }
   ];
 
   const inlineReels = document.querySelectorAll('.reel-card video');
@@ -311,7 +321,7 @@
     if (!cinemaModal) return;
     if (modalPlaylist && !modalPlaylist.children.length) {
       modalPlaylist.innerHTML = REELS_CATALOG.map(
-        (r, i) => `<button type="button" class="reel-playlist__btn" data-reel-id="${r.id}">0${i + 1}. ${r.title}</button>`
+        (r, i) => `<button type="button" class="reel-playlist__btn" data-reel-id="${r.id}">${String(i + 1).padStart(2, '0')}. ${r.title}</button>`
       ).join('');
       modalPlaylist.querySelectorAll('.reel-playlist__btn').forEach((b) => {
         b.addEventListener('click', () => playModalReel(b.dataset.reelId));
@@ -390,7 +400,7 @@
       const svcs = Array.from(quoteForm.querySelectorAll('[data-chip-group="services"] .chip-btn.is-selected')).map((b) => b.dataset.value);
 
       const lines = [
-        'Hello Divine Budget Entertainment, I would like a quote.',
+        'Hello Best Divine Entertainment, I would like a quote.',
         `Name: ${f.get('name') || ''}`,
         `Phone: ${f.get('phone') || ''}`,
         ev ? `Event: ${ev.dataset.value}` : '',
@@ -425,6 +435,7 @@
     if (e.key === 'Escape') {
       closeCinemaModal();
       closeLightbox();
+      closeMobileNav();
       if (waPopup) waPopup.classList.remove('open');
     } else if (lightbox && !lightbox.hidden) {
       if (e.key === 'ArrowRight') showLightbox(lbIdx + 1);

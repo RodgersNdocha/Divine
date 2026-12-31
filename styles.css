@@ -1,5 +1,5 @@
 /* ==========================================================================
-   DIVINE BUDGET ENTERTAINMENT — VISUAL-FIRST LUXURY CINEMA SYSTEM
+   BEST DIVINE ENTERTAINMENT — VISUAL-FIRST LUXURY CINEMA SYSTEM
    Typography & Palette matched to Sound Supply KE (Playfair Display + Inter)
    ========================================================================== */
 
@@ -267,16 +267,33 @@ h1 em, h2 em, h3 em {
   z-index: 1000;
   padding: 20px 0;
   border-bottom: 1px solid transparent;
-  transition: padding 0.35s var(--ease), background 0.35s var(--ease), border-color 0.35s var(--ease);
+  transition: padding 0.35s var(--ease), border-color 0.35s var(--ease);
+}
+
+/* Backdrop blur lives on ::before so .site-header never traps position:fixed mobile drawer! */
+.site-header::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: transparent;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.35s var(--ease), background 0.35s var(--ease);
 }
 
 .site-header.is-scrolled,
 .site-header--solid {
   padding: 13px 0;
+  border-bottom-color: rgba(176, 141, 87, 0.18);
+}
+
+.site-header.is-scrolled::before,
+.site-header--solid::before {
+  opacity: 1;
   background: var(--nav-glass);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
-  border-bottom-color: rgba(176, 141, 87, 0.18);
 }
 
 .site-header__inner {
@@ -718,13 +735,14 @@ h1 em, h2 em, h3 em {
 
 .reels-grid {
   display: grid;
-  grid-template-columns: repeat(6, 1fr);
-  gap: 14px;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
 }
 
 .reel-card {
   position: relative;
-  aspect-ratio: 9 / 15;
+  aspect-ratio: 9 / 14;
+  max-height: 420px;
   overflow: hidden;
   border-radius: 14px;
   border: 1px solid var(--line);
@@ -1491,7 +1509,7 @@ h1 em, h2 em, h3 em {
 
 @media (max-width: 1120px) {
   .reels-grid {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(4, 1fr);
   }
   .photo-wall {
     grid-template-columns: repeat(3, 1fr);
@@ -1504,21 +1522,34 @@ h1 em, h2 em, h3 em {
     position: fixed;
     top: 0;
     right: 0;
-    bottom: 0;
-    width: min(300px, 80vw);
-    background: var(--void);
+    width: min(300px, 82vw);
+    height: 100vh;
+    height: 100dvh;
+    background: #11100e;
     border-left: 1px solid var(--line-gold);
+    box-shadow: -24px 0 60px rgba(0, 0, 0, 0.75);
     flex-direction: column;
     align-items: flex-start;
-    justify-content: center;
-    padding: 40px 32px;
-    gap: 20px;
+    justify-content: flex-start;
+    padding: 96px 32px 40px;
+    gap: 6px;
+    overflow-y: auto;
     transform: translateX(100%);
-    transition: transform 0.35s var(--ease);
+    visibility: hidden;
+    transition: transform 0.35s var(--ease), visibility 0.35s ease;
     z-index: 1001;
   }
-  .site-nav.is-open { transform: translateX(0); }
-  .menu-toggle { display: inline-flex; z-index: 1002; }
+  .site-nav.is-open {
+    transform: translateX(0);
+    visibility: visible;
+  }
+  .site-nav a {
+    width: 100%;
+    font-size: 0.92rem;
+    padding: 14px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .menu-toggle { position: relative; display: inline-flex; z-index: 1002; }
   .header-phone { display: none; }
   .disciplines-grid { grid-template-columns: repeat(2, 1fr); }
   .stats-strip { grid-template-columns: repeat(2, 1fr); }

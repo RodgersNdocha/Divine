@@ -4,7 +4,7 @@ window.DIVINE_GALLERY = [
     "thumb": "assets/media/gallery-thumbs/photo-001.jpg",
     "full": "assets/media/gallery-full/photo-001.jpg",
     "cat": "sound",
-    "label": "Concert Stage & DB Line-Array",
+    "label": "Concert Stage & BD Line-Array",
     "orient": "landscape",
     "srcName": "IMG20251018181700.jpg"
   },
@@ -36,6 +36,33 @@ window.DIVINE_GALLERY = [
     "srcName": "DSC_0362.jpg"
   },
   {
+    "id": 127,
+    "thumb": "assets/media/gallery-thumbs/photo-127.jpg",
+    "full": "assets/media/gallery-full/photo-127.jpg",
+    "cat": "graduations",
+    "label": "Graduation Garden Procession",
+    "orient": "landscape",
+    "srcName": "VT.185.jpg"
+  },
+  {
+    "id": 128,
+    "thumb": "assets/media/gallery-thumbs/photo-128.jpg",
+    "full": "assets/media/gallery-full/photo-128.jpg",
+    "cat": "graduations",
+    "label": "Graduate Portrait Under Starburst Tent",
+    "orient": "landscape",
+    "srcName": "VT.260.jpg"
+  },
+  {
+    "id": 129,
+    "thumb": "assets/media/gallery-thumbs/photo-129.jpg",
+    "full": "assets/media/gallery-full/photo-129.jpg",
+    "cat": "graduations",
+    "label": "Graduation Party Group Celebration",
+    "orient": "landscape",
+    "srcName": "VT.599.jpg"
+  },
+  {
     "id": 5,
     "thumb": "assets/media/gallery-thumbs/photo-005.jpg",
     "full": "assets/media/gallery-full/photo-005.jpg",
@@ -54,11 +81,110 @@ window.DIVINE_GALLERY = [
     "srcName": "IMG20260725192508.jpg"
   },
   {
+    "id": 119,
+    "thumb": "assets/media/gallery-thumbs/photo-119.jpg",
+    "full": "assets/media/gallery-full/photo-119.jpg",
+    "cat": "sound",
+    "label": "BD Flight Case & Line-Array Stack",
+    "orient": "portrait",
+    "srcName": "IMG_4203.jpeg"
+  },
+  {
+    "id": 120,
+    "thumb": "assets/media/gallery-thumbs/photo-120.jpg",
+    "full": "assets/media/gallery-full/photo-120.jpg",
+    "cat": "sound",
+    "label": "BD Stage Wedge Monitor",
+    "orient": "portrait",
+    "srcName": "IMG_4202.jpeg"
+  },
+  {
+    "id": 121,
+    "thumb": "assets/media/gallery-thumbs/photo-121.jpg",
+    "full": "assets/media/gallery-full/photo-121.jpg",
+    "cat": "sound",
+    "label": "LED Stage Backdrop & Platform",
+    "orient": "portrait",
+    "srcName": "IMG20261221153457.jpg"
+  },
+  {
+    "id": 122,
+    "thumb": "assets/media/gallery-thumbs/photo-122.jpg",
+    "full": "assets/media/gallery-full/photo-122.jpg",
+    "cat": "sound",
+    "label": "BD Touring Speaker & Sub Stack",
+    "orient": "portrait",
+    "srcName": "WhatsApp Image 2026-12-28 at 15.07.06 (1).jpeg"
+  },
+  {
+    "id": 123,
+    "thumb": "assets/media/gallery-thumbs/photo-123.jpg",
+    "full": "assets/media/gallery-full/photo-123.jpg",
+    "cat": "sound",
+    "label": "Outdoor BD Sound Tower",
+    "orient": "portrait",
+    "srcName": "WhatsApp Image 2026-12-28 at 15.07.06.jpeg"
+  },
+  {
+    "id": 124,
+    "thumb": "assets/media/gallery-thumbs/photo-124.jpg",
+    "full": "assets/media/gallery-full/photo-124.jpg",
+    "cat": "sound",
+    "label": "Tent Entrance PA Speaker Setup",
+    "orient": "portrait",
+    "srcName": "WhatsApp Image 2026-12-28 at 15.07.09.jpeg"
+  },
+  {
+    "id": 130,
+    "thumb": "assets/media/gallery-thumbs/photo-130.jpg",
+    "full": "assets/media/gallery-full/photo-130.jpg",
+    "cat": "graduations",
+    "label": "Graduate & Family Portrait",
+    "orient": "landscape",
+    "srcName": "VT.351.jpg"
+  },
+  {
+    "id": 131,
+    "thumb": "assets/media/gallery-thumbs/photo-131.jpg",
+    "full": "assets/media/gallery-full/photo-131.jpg",
+    "cat": "graduations",
+    "label": "Emerald & Ivory Graduation Pavilion",
+    "orient": "landscape",
+    "srcName": "VT.6.jpg"
+  },
+  {
+    "id": 132,
+    "thumb": "assets/media/gallery-thumbs/photo-132.jpg",
+    "full": "assets/media/gallery-full/photo-132.jpg",
+    "cat": "graduations",
+    "label": "Class of 2026 Graduation Portrait",
+    "orient": "landscape",
+    "srcName": "VT.52.jpg"
+  },
+  {
+    "id": 125,
+    "thumb": "assets/media/gallery-thumbs/photo-125.jpg",
+    "full": "assets/media/gallery-full/photo-125.jpg",
+    "cat": "venues",
+    "label": "VIP Red-Carpet Marquee Stage",
+    "orient": "portrait",
+    "srcName": "IMG20261215082839.jpg"
+  },
+  {
+    "id": 126,
+    "thumb": "assets/media/gallery-thumbs/photo-126.jpg",
+    "full": "assets/media/gallery-full/photo-126.jpg",
+    "cat": "venues",
+    "label": "VIP Ceremonial Banquet Seating",
+    "orient": "portrait",
+    "srcName": "IMG_4196.jpeg"
+  },
+  {
     "id": 7,
     "thumb": "assets/media/gallery-thumbs/photo-007.jpg",
     "full": "assets/media/gallery-full/photo-007.jpg",
     "cat": "sound",
-    "label": "Concert Stage & DB Line-Array",
+    "label": "Concert Stage & BD Line-Array",
     "orient": "landscape",
     "srcName": "IMG20251018181638.jpg"
   },
@@ -94,7 +220,7 @@ window.DIVINE_GALLERY = [
     "thumb": "assets/media/gallery-thumbs/photo-011.jpg",
     "full": "assets/media/gallery-full/photo-011.jpg",
     "cat": "dj",
-    "label": "DB Branded DJ Booth",
+    "label": "BD Branded DJ Booth",
     "orient": "portrait",
     "srcName": "IMG20261209135118.jpg"
   },
@@ -112,7 +238,7 @@ window.DIVINE_GALLERY = [
     "thumb": "assets/media/gallery-thumbs/photo-013.jpg",
     "full": "assets/media/gallery-full/photo-013.jpg",
     "cat": "sound",
-    "label": "DB Subwoofer & Speaker Stack",
+    "label": "BD Subwoofer & Speaker Stack",
     "orient": "portrait",
     "srcName": "IMG20260605090543.jpg"
   },
@@ -144,6 +270,258 @@ window.DIVINE_GALLERY = [
     "srcName": "IMG20261024121154.jpg"
   },
   {
+    "id": 133,
+    "thumb": "assets/media/gallery-thumbs/photo-133.jpg",
+    "full": "assets/media/gallery-full/photo-133.jpg",
+    "cat": "graduations",
+    "label": "Graduation Lawn Dance & MC Hype",
+    "orient": "landscape",
+    "srcName": "VT.158.jpg"
+  },
+  {
+    "id": 134,
+    "thumb": "assets/media/gallery-thumbs/photo-134.jpg",
+    "full": "assets/media/gallery-full/photo-134.jpg",
+    "cat": "graduations",
+    "label": "Guests Dancing at Garden Graduation",
+    "orient": "landscape",
+    "srcName": "VT.110.jpg"
+  },
+  {
+    "id": 135,
+    "thumb": "assets/media/gallery-thumbs/photo-135.jpg",
+    "full": "assets/media/gallery-full/photo-135.jpg",
+    "cat": "graduations",
+    "label": "Family Milestone Portrait",
+    "orient": "landscape",
+    "srcName": "VT.459.jpg"
+  },
+  {
+    "id": 136,
+    "thumb": "assets/media/gallery-thumbs/photo-136.jpg",
+    "full": "assets/media/gallery-full/photo-136.jpg",
+    "cat": "graduations",
+    "label": "Graduation Reception Table Detail",
+    "orient": "landscape",
+    "srcName": "VT.8.jpg"
+  },
+  {
+    "id": 137,
+    "thumb": "assets/media/gallery-thumbs/photo-137.jpg",
+    "full": "assets/media/gallery-full/photo-137.jpg",
+    "cat": "graduations",
+    "label": "Class of 2026 Backdrop & Portrait",
+    "orient": "landscape",
+    "srcName": "VT.1.jpg"
+  },
+  {
+    "id": 138,
+    "thumb": "assets/media/gallery-thumbs/photo-138.jpg",
+    "full": "assets/media/gallery-full/photo-138.jpg",
+    "cat": "graduations",
+    "label": "Graduation Garden Celebration",
+    "orient": "landscape",
+    "srcName": "VT.104.jpg"
+  },
+  {
+    "id": 139,
+    "thumb": "assets/media/gallery-thumbs/photo-139.jpg",
+    "full": "assets/media/gallery-full/photo-139.jpg",
+    "cat": "graduations",
+    "label": "Graduation Party Games & Dance",
+    "orient": "landscape",
+    "srcName": "VT.113.jpg"
+  },
+  {
+    "id": 140,
+    "thumb": "assets/media/gallery-thumbs/photo-140.jpg",
+    "full": "assets/media/gallery-full/photo-140.jpg",
+    "cat": "graduations",
+    "label": "Graduation Party Games & Dance",
+    "orient": "landscape",
+    "srcName": "VT.115.jpg"
+  },
+  {
+    "id": 141,
+    "thumb": "assets/media/gallery-thumbs/photo-141.jpg",
+    "full": "assets/media/gallery-full/photo-141.jpg",
+    "cat": "graduations",
+    "label": "Graduation Garden Celebration",
+    "orient": "landscape",
+    "srcName": "VT.133.jpg"
+  },
+  {
+    "id": 142,
+    "thumb": "assets/media/gallery-thumbs/photo-142.jpg",
+    "full": "assets/media/gallery-full/photo-142.jpg",
+    "cat": "graduations",
+    "label": "Graduation Garden Celebration",
+    "orient": "landscape",
+    "srcName": "VT.151.jpg"
+  },
+  {
+    "id": 143,
+    "thumb": "assets/media/gallery-thumbs/photo-143.jpg",
+    "full": "assets/media/gallery-full/photo-143.jpg",
+    "cat": "graduations",
+    "label": "Graduation Garden Celebration",
+    "orient": "landscape",
+    "srcName": "VT.153.jpg"
+  },
+  {
+    "id": 144,
+    "thumb": "assets/media/gallery-thumbs/photo-144.jpg",
+    "full": "assets/media/gallery-full/photo-144.jpg",
+    "cat": "graduations",
+    "label": "Graduation Pavilion & Lawn Setup",
+    "orient": "landscape",
+    "srcName": "VT.16.jpg"
+  },
+  {
+    "id": 145,
+    "thumb": "assets/media/gallery-thumbs/photo-145.jpg",
+    "full": "assets/media/gallery-full/photo-145.jpg",
+    "cat": "graduations",
+    "label": "Graduation Garden Celebration",
+    "orient": "landscape",
+    "srcName": "VT.17.jpg"
+  },
+  {
+    "id": 146,
+    "thumb": "assets/media/gallery-thumbs/photo-146.jpg",
+    "full": "assets/media/gallery-full/photo-146.jpg",
+    "cat": "graduations",
+    "label": "Graduation Garden Celebration",
+    "orient": "portrait",
+    "srcName": "VT.172.jpg"
+  },
+  {
+    "id": 147,
+    "thumb": "assets/media/gallery-thumbs/photo-147.jpg",
+    "full": "assets/media/gallery-full/photo-147.jpg",
+    "cat": "graduations",
+    "label": "Graduation Garden Celebration",
+    "orient": "landscape",
+    "srcName": "VT.175.jpg"
+  },
+  {
+    "id": 148,
+    "thumb": "assets/media/gallery-thumbs/photo-148.jpg",
+    "full": "assets/media/gallery-full/photo-148.jpg",
+    "cat": "graduations",
+    "label": "Graduation Garden Celebration",
+    "orient": "landscape",
+    "srcName": "VT.18.jpg"
+  },
+  {
+    "id": 149,
+    "thumb": "assets/media/gallery-thumbs/photo-149.jpg",
+    "full": "assets/media/gallery-full/photo-149.jpg",
+    "cat": "graduations",
+    "label": "Graduation Garden Celebration",
+    "orient": "landscape",
+    "srcName": "VT.19.jpg"
+  },
+  {
+    "id": 150,
+    "thumb": "assets/media/gallery-thumbs/photo-150.jpg",
+    "full": "assets/media/gallery-full/photo-150.jpg",
+    "cat": "graduations",
+    "label": "Graduation Garden Celebration",
+    "orient": "landscape",
+    "srcName": "VT.20.jpg"
+  },
+  {
+    "id": 151,
+    "thumb": "assets/media/gallery-thumbs/photo-151.jpg",
+    "full": "assets/media/gallery-full/photo-151.jpg",
+    "cat": "graduations",
+    "label": "Graduation Garden Celebration",
+    "orient": "landscape",
+    "srcName": "VT.21.jpg"
+  },
+  {
+    "id": 152,
+    "thumb": "assets/media/gallery-thumbs/photo-152.jpg",
+    "full": "assets/media/gallery-full/photo-152.jpg",
+    "cat": "graduations",
+    "label": "Graduation Garden Celebration",
+    "orient": "landscape",
+    "srcName": "VT.23.jpg"
+  },
+  {
+    "id": 153,
+    "thumb": "assets/media/gallery-thumbs/photo-153.jpg",
+    "full": "assets/media/gallery-full/photo-153.jpg",
+    "cat": "graduations",
+    "label": "Graduation Party Games & Dance",
+    "orient": "landscape",
+    "srcName": "VT.318.jpg"
+  },
+  {
+    "id": 154,
+    "thumb": "assets/media/gallery-thumbs/photo-154.jpg",
+    "full": "assets/media/gallery-full/photo-154.jpg",
+    "cat": "graduations",
+    "label": "Graduation Party Games & Dance",
+    "orient": "landscape",
+    "srcName": "VT.325.jpg"
+  },
+  {
+    "id": 155,
+    "thumb": "assets/media/gallery-thumbs/photo-155.jpg",
+    "full": "assets/media/gallery-full/photo-155.jpg",
+    "cat": "graduations",
+    "label": "Graduation Party Games & Dance",
+    "orient": "landscape",
+    "srcName": "VT.383.jpg"
+  },
+  {
+    "id": 156,
+    "thumb": "assets/media/gallery-thumbs/photo-156.jpg",
+    "full": "assets/media/gallery-full/photo-156.jpg",
+    "cat": "graduations",
+    "label": "Graduation Pavilion & Lawn Setup",
+    "orient": "landscape",
+    "srcName": "VT.4.jpg"
+  },
+  {
+    "id": 157,
+    "thumb": "assets/media/gallery-thumbs/photo-157.jpg",
+    "full": "assets/media/gallery-full/photo-157.jpg",
+    "cat": "graduations",
+    "label": "Class of 2026 Backdrop & Portrait",
+    "orient": "landscape",
+    "srcName": "VT.460.jpg"
+  },
+  {
+    "id": 158,
+    "thumb": "assets/media/gallery-thumbs/photo-158.jpg",
+    "full": "assets/media/gallery-full/photo-158.jpg",
+    "cat": "graduations",
+    "label": "Graduation Garden Celebration",
+    "orient": "landscape",
+    "srcName": "VT.47.jpg"
+  },
+  {
+    "id": 159,
+    "thumb": "assets/media/gallery-thumbs/photo-159.jpg",
+    "full": "assets/media/gallery-full/photo-159.jpg",
+    "cat": "graduations",
+    "label": "Graduation Pavilion & Lawn Setup",
+    "orient": "landscape",
+    "srcName": "VT.5.jpg"
+  },
+  {
+    "id": 160,
+    "thumb": "assets/media/gallery-thumbs/photo-160.jpg",
+    "full": "assets/media/gallery-full/photo-160.jpg",
+    "cat": "graduations",
+    "label": "Class of 2026 Backdrop & Portrait",
+    "orient": "landscape",
+    "srcName": "VT.57.jpg"
+  },
+  {
     "id": 17,
     "thumb": "assets/media/gallery-thumbs/photo-017.jpg",
     "full": "assets/media/gallery-full/photo-017.jpg",
@@ -165,7 +543,7 @@ window.DIVINE_GALLERY = [
     "id": 19,
     "thumb": "assets/media/gallery-thumbs/photo-019.jpg",
     "full": "assets/media/gallery-full/photo-019.jpg",
-    "cat": "corporate",
+    "cat": "graduations",
     "label": "Academic Convocation Hall",
     "orient": "portrait",
     "srcName": "IMG20261127103405.jpg"
@@ -184,7 +562,7 @@ window.DIVINE_GALLERY = [
     "thumb": "assets/media/gallery-thumbs/photo-021.jpg",
     "full": "assets/media/gallery-full/photo-021.jpg",
     "cat": "dj",
-    "label": "DB Branded DJ Booth",
+    "label": "BD Branded DJ Booth",
     "orient": "portrait",
     "srcName": "IMG20260725172746.jpg"
   },
@@ -192,19 +570,10 @@ window.DIVINE_GALLERY = [
     "id": 22,
     "thumb": "assets/media/gallery-thumbs/photo-022.jpg",
     "full": "assets/media/gallery-full/photo-022.jpg",
-    "cat": "corporate",
-    "label": "Divine Crew On Stage",
+    "cat": "dj",
+    "label": "Best Divine Crew On Stage",
     "orient": "landscape",
     "srcName": "DSC_4177.jpg"
-  },
-  {
-    "id": 23,
-    "thumb": "assets/media/gallery-thumbs/photo-023.jpg",
-    "full": "assets/media/gallery-full/photo-023.jpg",
-    "cat": "corporate",
-    "label": "Tower Sacco Live Showcase",
-    "orient": "landscape",
-    "srcName": "work-2.jpg"
   },
   {
     "id": 24,
@@ -382,7 +751,7 @@ window.DIVINE_GALLERY = [
     "thumb": "assets/media/gallery-thumbs/photo-043.jpg",
     "full": "assets/media/gallery-full/photo-043.jpg",
     "cat": "dj",
-    "label": "DB Branded DJ Booth",
+    "label": "BD Branded DJ Booth",
     "orient": "portrait",
     "srcName": "IMG20260725130625.jpg"
   },
@@ -931,7 +1300,7 @@ window.DIVINE_GALLERY = [
     "thumb": "assets/media/gallery-thumbs/photo-104.jpg",
     "full": "assets/media/gallery-full/photo-104.jpg",
     "cat": "dj",
-    "label": "DB Branded DJ Booth",
+    "label": "BD Branded DJ Booth",
     "orient": "portrait",
     "srcName": "IMG20261215091401.jpg"
   },
@@ -952,113 +1321,5 @@ window.DIVINE_GALLERY = [
     "label": "Ruracio & Wedding Celebration",
     "orient": "portrait",
     "srcName": "IMG_20260725_151115.jpg"
-  },
-  {
-    "id": 107,
-    "thumb": "assets/media/gallery-thumbs/photo-107.jpg",
-    "full": "assets/media/gallery-full/photo-107.jpg",
-    "cat": "corporate",
-    "label": "Divine Crew & Event Partners",
-    "orient": "landscape",
-    "srcName": "hero-event.jpg"
-  },
-  {
-    "id": 108,
-    "thumb": "assets/media/gallery-thumbs/photo-108.jpg",
-    "full": "assets/media/gallery-full/photo-108.jpg",
-    "cat": "corporate",
-    "label": "Divine Crew & Event Partners",
-    "orient": "portrait",
-    "srcName": "portrait-1.jpg"
-  },
-  {
-    "id": 109,
-    "thumb": "assets/media/gallery-thumbs/photo-109.jpg",
-    "full": "assets/media/gallery-full/photo-109.jpg",
-    "cat": "corporate",
-    "label": "Divine Crew & Event Partners",
-    "orient": "portrait",
-    "srcName": "portrait-2.jpg"
-  },
-  {
-    "id": 110,
-    "thumb": "assets/media/gallery-thumbs/photo-110.jpg",
-    "full": "assets/media/gallery-full/photo-110.jpg",
-    "cat": "corporate",
-    "label": "Corporate Podium & PA",
-    "orient": "portrait",
-    "srcName": "portrait-3.jpg"
-  },
-  {
-    "id": 111,
-    "thumb": "assets/media/gallery-thumbs/photo-111.jpg",
-    "full": "assets/media/gallery-full/photo-111.jpg",
-    "cat": "corporate",
-    "label": "Divine Crew & Event Partners",
-    "orient": "landscape",
-    "srcName": "work-1.jpg"
-  },
-  {
-    "id": 112,
-    "thumb": "assets/media/gallery-thumbs/photo-112.jpg",
-    "full": "assets/media/gallery-full/photo-112.jpg",
-    "cat": "corporate",
-    "label": "Divine Crew & Event Partners",
-    "orient": "landscape",
-    "srcName": "work-3.jpg"
-  },
-  {
-    "id": 113,
-    "thumb": "assets/media/gallery-thumbs/photo-113.jpg",
-    "full": "assets/media/gallery-full/photo-113.jpg",
-    "cat": "corporate",
-    "label": "Corporate Podium & PA",
-    "orient": "landscape",
-    "srcName": "work-4.jpg"
-  },
-  {
-    "id": 114,
-    "thumb": "assets/media/gallery-thumbs/photo-114.jpg",
-    "full": "assets/media/gallery-full/photo-114.jpg",
-    "cat": "corporate",
-    "label": "Corporate Podium & PA",
-    "orient": "landscape",
-    "srcName": "work-5.jpg"
-  },
-  {
-    "id": 115,
-    "thumb": "assets/media/gallery-thumbs/photo-115.jpg",
-    "full": "assets/media/gallery-full/photo-115.jpg",
-    "cat": "corporate",
-    "label": "Divine Crew & Event Partners",
-    "orient": "landscape",
-    "srcName": "work-6.jpg"
-  },
-  {
-    "id": 116,
-    "thumb": "assets/media/gallery-thumbs/photo-116.jpg",
-    "full": "assets/media/gallery-full/photo-116.jpg",
-    "cat": "corporate",
-    "label": "Divine Crew & Event Partners",
-    "orient": "landscape",
-    "srcName": "work-7.jpg"
-  },
-  {
-    "id": 117,
-    "thumb": "assets/media/gallery-thumbs/photo-117.jpg",
-    "full": "assets/media/gallery-full/photo-117.jpg",
-    "cat": "corporate",
-    "label": "Divine Crew & Event Partners",
-    "orient": "landscape",
-    "srcName": "work-8.jpg"
-  },
-  {
-    "id": 118,
-    "thumb": "assets/media/gallery-thumbs/photo-118.jpg",
-    "full": "assets/media/gallery-full/photo-118.jpg",
-    "cat": "corporate",
-    "label": "Divine Crew & Event Partners",
-    "orient": "landscape",
-    "srcName": "work-9.jpg"
   }
 ];
